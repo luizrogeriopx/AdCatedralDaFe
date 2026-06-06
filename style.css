@@ -74,7 +74,7 @@ img {
     top: 0;
     left: 0;
     width: 100%;
-    background: #090f10;
+    background: #000000;
     height: 80px;
     z-index: 1000;
     display: flex;
@@ -291,7 +291,7 @@ img {
 
 /* FOOTER */
 .footer {
-    background: #090f10;
+    background: #000000;
     color: #bbb;
     padding: 4rem 0 2rem;
 }
